@@ -26,7 +26,19 @@ if (stamina < 30) {
 } else {
     document.getElementById('staminaValue').style.color = '';
 }
-
+if (stamina < 30) {
+  state = 'Tired';
+  image = 'assets/tired.png';
+} else if (fullness < 30) {
+  state = 'Hungry';
+  image = 'assets/hungry.png';
+} else if (mood < 30) {
+  state = 'Sad';
+  image = 'assets/sad.png';
+} else if (fullness >= 80 && mood >= 80 && stamina >= 80) {
+  state = 'Happy';
+  image = 'assets/happy.png';
+}
     document.getElementById('status').textContent = state;
     let message = '';
 
