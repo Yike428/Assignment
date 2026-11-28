@@ -9,7 +9,7 @@ function updateCat(){
 
     let state = 'Normal';
     let image = 'assets/normal.png';
-    if (stamina < 30) {
+    if (stamina < 40) {
         state = 'Tired';
         image = 'assets/tired.png';
     } else if (fullness < 30) {
